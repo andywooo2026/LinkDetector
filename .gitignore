@@ -1,0 +1,15 @@
+out/
+build/
+*.exe
+*.dll
+.vs/
+*.ipch
+*.pdb
+*.obj
+*.tlog
+*.log
+*.user
+x64/
+x86/
+Debug/
+Release/
